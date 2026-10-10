@@ -1,4 +1,4 @@
-# Placement & Interview Prep AI Assistant
+# Placement & Interview Prep AI Assistant 
 
 A GenAI-powered assistant that helps students prepare for placements: ATS
 resume analysis, job-description matching, resume improvement, cover letter
